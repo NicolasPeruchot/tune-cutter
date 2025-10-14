@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="none" />
+  <!-- smooth treble (G) clef-ish vector path -->
+  <path d="M38 6
+           C30 8, 24 16, 30 22
+           C36 28, 46 24, 40 32
+           C34 40, 24 44, 28 52
+           C32 60, 46 58, 46 48
+           C46 38, 36 36, 34 30
+           C32 24, 44 18, 38 12"
+        fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
